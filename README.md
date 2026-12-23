@@ -84,7 +84,6 @@ I focus on **modern web technologies**, **clean backend architecture**, and buil
 
 | Project | Tech Stack | Description | Link |
 |:--------|:-----------|:------------|:----:|
-| **ilakkanam.in** | `Next.js` `Tailwind` `Vercel` | Developed the official client's company website with certificate validation system | [Live ↗](https://ilakkanam.in) |
 | **CyberXelerae 2K26** | `Next.js` `Tailwind` `Vercel` | Official cybersecurity symposium website with event registration | [Live ↗](https://cyberxelerae2k26.vercel.app/) |
 | **Better.com Clone** | `React` `Node.js` `Tailwind` | Real estate platform with property listings & mortgage calculator | [Live ↗](https://better-com-clone-balas.vercel.app/) |
 | **HavenTrail** | `Node.js` `Maps API` `MongoDB` | Travel safety platform with real-time location sharing & alerts | [Live ↗](https://haventrail.free.nf) |
@@ -136,17 +135,6 @@ RMK College of Engineering and Technology · 2023 – 2027 · CGPA: 8.12
 ---
 
 ### Experience
-
-**Front-End Developer Intern** · Codeship Private Limited, Chennai (Onsite)
-`React` `Tailwind CSS` `ShadCN/UI` · May 2025 – June 2025
-
-- Developed the official client website [ilakkanam.in](https://ilakkanam.in) end-to-end based on client requirements
-- Owned the complete SDLC — requirement gathering, UI planning, development, testing, deployment, and optimization
-- Built a responsive, production-ready application focused on performance, scalability, and user experience
-- Applied SEO optimization and accessibility improvements, achieving strong Lighthouse scores
-- Worked in an agile environment with debugging, code reviews, and real-time problem solving
-
-<br/>
 
 **Full Stack Developer Intern** · Vizoroz Technologies, Chennai (Remote)
 `React` `FastAPI` `Microsoft SQL Server` `ShadCN` · Oct 2025 – April 2026
